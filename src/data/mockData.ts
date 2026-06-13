@@ -6,69 +6,68 @@ import {
 } from "@/types";
 
 export const mockMarket: MarketAnalysis = {
-  marketScore: 78,
-  tam: "$340 Billion globally by 2028",
-  sam: "$45 Billion in target regions",
-  som: "$2.5 Billion achievable in 5 years",
-  growthRate: "24.5% CAGR",
+  marketScore: 92,
+  tam: "$120 Billion globally by 2030 in emergency medical logistics",
+  sam: "$18 Billion in developing regions with poor road infrastructure",
+  som: "$1.2 Billion achievable in 5 years",
+  growthRate: "35% CAGR",
   trends: [
-    "AI-first enterprise solutions gaining traction",
-    "Remote work driving demand for productivity tools",
-    "Consolidation of fragmented markets",
-    "Shift from on-premise to cloud-native solutions",
+    "Rapid adoption of autonomous UAVs for critical logistics",
+    "Government subsidies for rural healthcare improvement",
+    "Advancements in cold-chain drone payload technologies",
+    "Regulatory easing for beyond visual line of sight (BVLOS) flights",
   ],
   opportunities: [
-    "Underserved mid-market segment with high willingness to pay",
-    "Strategic partnerships with established enterprise players",
-    "International expansion into emerging markets",
+    "Saving lives by delivering anti-venom and blood within 15 minutes",
+    "B2B contracts with national health ministries",
+    "Expansion into disaster-relief operations",
   ],
   threats: [
-    "Big tech companies expanding into adjacent markets",
-    "Economic downturn reducing enterprise software budgets",
-    "Regulatory changes in data privacy and AI governance",
+    "Complex aviation regulatory approvals in some regions",
+    "Weather dependency for drone operations",
+    "Battery technology limitations on maximum range",
   ],
-  summary: "The target market shows strong fundamentals with a $340B TAM growing at 24.5% CAGR. The mid-market segment presents a particularly compelling opportunity with limited competition and high switching costs.",
+  summary: "AeroHeal addresses a highly emotional, deeply impactful market. Delivering life-saving medical supplies via drone in under 15 minutes represents a $120B TAM growing at 35% CAGR. This is a rare combination of massive financial upside and immense social good.",
 };
 
 export const mockCompetitor: CompetitorAnalysis = {
-  competitionScore: 62,
+  competitionScore: 85,
   directCompetitors: [
-    { name: "CompetitorAlpha", description: "Market leader with 35% share", strengths: ["Brand recognition", "Large sales team"], weaknesses: ["Legacy technology", "Slow innovation"], marketShare: "35%" },
-    { name: "BetaTech", description: "Well-funded Series C startup", strengths: ["Modern UX", "Strong engineering"], weaknesses: ["Limited market presence", "High burn rate"], marketShare: "12%" },
-    { name: "GammaAI", description: "AI-native challenger", strengths: ["Cutting-edge AI", "Developer community"], weaknesses: ["Enterprise readiness", "Limited integrations"], marketShare: "8%" },
+    { name: "Zipline", description: "Market leader in drone delivery", strengths: ["Proven track record", "Strong government ties"], weaknesses: ["Fixed-wing requires complex catapults", "Expensive infrastructure"], marketShare: "40%" },
+    { name: "Wing", description: "Alphabet subsidiary", strengths: ["Deep pockets", "Advanced software"], weaknesses: ["Focused mostly on consumer retail", "Not medical-specific"], marketShare: "10%" },
   ],
   indirectCompetitors: [
-    { name: "Generic SaaS Tools", description: "Horizontal platforms offering partial solutions", strengths: ["Large user base"], weaknesses: ["Not purpose-built"] },
-    { name: "In-house Solutions", description: "Custom-built by enterprise teams", strengths: ["Tailored to needs"], weaknesses: ["Expensive to maintain"] },
+    { name: "Traditional Ambulances", description: "Ground-based emergency transport", strengths: ["Established infrastructure"], weaknesses: ["Slow in traffic", "Cannot reach remote areas"] },
+    { name: "Helicopter EMS", description: "Air ambulance services", strengths: ["High payload, carries patients"], weaknesses: ["Exorbitantly expensive", "Requires helipads"] },
   ],
-  differentiationAnalysis: "The startup differentiates through AI-native architecture and vertical specialization, offering 10x faster time-to-value compared to horizontal competitors.",
-  competitiveMoat: "Network effects from data flywheel, vertical integration, and switching costs create a moderate but growing competitive moat.",
-  summary: "The competitive landscape is moderately intense with one dominant player and several well-funded challengers. The startup's AI-first approach and vertical focus provide meaningful differentiation.",
+  differentiationAnalysis: "AeroHeal differentiates through its proprietary VTOL (Vertical Take-Off and Landing) technology that requires zero ground infrastructure, making it 80% cheaper to deploy than Zipline.",
+  competitiveMoat: "Deep regulatory approvals, patented cold-chain payloads, and exclusive government contracts create an incredibly strong moat.",
+  summary: "While Zipline is a formidable incumbent, AeroHeal's infrastructure-free VTOL approach fundamentally changes the unit economics of medical delivery, giving it a massive edge in developing nations.",
 };
 
 export const mockFinancial: FinancialAnalysis = {
-  financialScore: 71,
-  revenueModel: "SaaS subscription with tiered pricing. Enterprise tier at $500/seat/month, Growth tier at $150/seat/month, Starter at $49/seat/month.",
-  pricingStrategy: "Value-based pricing anchored to competitor alternatives with a 30% discount at entry. Land-and-expand strategy with usage-based upsells.",
-  unitEconomics: "Estimated gross margin of 78%. Target LTV:CAC ratio of 4:1 within 18 months of optimization.",
-  cacEstimate: "$2,800 blended CAC with $1,200 for SMB and $8,500 for Enterprise through direct sales.",
-  ltvEstimate: "$18,000 estimated LTV based on 28-month average lifetime and $640 average MRR per account.",
-  profitabilityTimeline: "Expected to reach cash-flow positive in 24-30 months with current growth trajectory and unit economics.",
-  summary: "Financial model shows promising unit economics with a viable path to profitability within 24-30 months. The LTV:CAC ratio of 4:1 is strong for the industry segment.",
+  financialScore: 88,
+  revenueModel: "B2B/B2G Hardware-as-a-Service (HaaS). Governments and hospital networks pay a $15,000 monthly subscription per hub, plus $10 per critical delivery.",
+  pricingStrategy: "Value-based pricing. A single helicopter flight costs $5,000; AeroHeal costs $10. The ROI for healthcare systems is instant.",
+  unitEconomics: "Drone manufacturing cost: $3,500. Expected lifespan: 3 years. Gross margin on delivery operations: 85%.",
+  cacEstimate: "$45,000 blended B2G CAC, but average contract value is $1.2M annually.",
+  ltvEstimate: "$4.5M estimated LTV based on 5-year government contract renewals.",
+  profitabilityTimeline: "Expected to reach cash-flow positive in 18 months once the first 3 national networks are operational.",
+  summary: "The unit economics are phenomenal. Once the R&D and regulatory hurdles are cleared, this operates as a high-margin logistics network with massive B2G lock-in.",
 };
 
 export const mockPMF: PMFAnalysis = {
-  pmfScore: 74,
-  painSeverity: 8,
-  urgency: 7,
-  willingnessToPay: 7,
-  targetSegmentFit: "Strong fit with mid-market companies (100-1000 employees) experiencing rapid growth and digital transformation. These organizations have the budget but lack the internal expertise.",
+  pmfScore: 95,
+  painSeverity: 10,
+  urgency: 10,
+  willingnessToPay: 9,
+  targetSegmentFit: "Perfect fit for Ministries of Health in developing nations and rural hospital networks. They face a literal life-or-death problem with zero existing affordable solutions.",
   adoptionBarriers: [
-    "Integration complexity with existing enterprise systems",
-    "Change management resistance from established workflows",
-    "Security and compliance concerns in regulated industries",
+    "Aviation regulatory approvals",
+    "Local community acceptance and education",
+    "Integration with existing hospital dispatch systems",
   ],
-  summary: "Strong product-market fit signals with high pain severity (8/10) and solid willingness to pay (7/10). The mid-market segment shows the strongest alignment with the solution's value proposition.",
+  summary: "Unprecedented product-market fit. When the problem is 'people are dying because blood takes 4 hours by road', and your solution is 'we fly it there in 10 minutes', the urgency is 10/10.",
 };
 
 export const mockRisk: RiskAnalysis = {
@@ -115,14 +114,14 @@ export const mockSkeptic: SkepticAnalysis = {
 };
 
 export const mockVC: VCAnalysis = {
-  investmentRecommendation: "MAYBE",
-  investabilityScore: 68,
-  founderStoryAssessment: "The founding team has relevant domain expertise and prior startup experience. However, the team lacks a seasoned enterprise sales leader, which is critical for the go-to-market strategy.",
-  defensibility: "Moderate defensibility through data network effects and vertical specialization. The competitive moat is still forming and needs 12-18 months of execution to become significant.",
-  scalability: "Strong scalability potential if enterprise sales motion is validated. The SaaS model inherently supports expansion, and the AI-native architecture enables efficient scaling.",
-  exitPotential: "Multiple exit pathways including strategic acquisition by enterprise software incumbents or public market IPO at $1B+ valuation if execution meets projections.",
-  dealTermsSuggestion: "Series A: $8-12M at $40-50M pre-money valuation. Milestone-based funding with emphasis on proving enterprise PMF within 12 months.",
-  summary: "Conditionally investable. The market opportunity is compelling and the product approach is differentiated, but the team needs to demonstrate enterprise sales traction before a full commitment.",
+  investmentRecommendation: "INVEST",
+  investabilityScore: 94,
+  founderStoryAssessment: "The founding team combines ex-SpaceX aerospace engineers with seasoned global health experts. This is the exact DNA required to solve this massive logistical and regulatory challenge.",
+  defensibility: "Incredibly high. The regulatory approvals, VTOL hardware patents, and multi-year government contracts create a moat that is almost impossible for software-only startups to breach.",
+  scalability: "Highly scalable. Once a regional hub is established, adding more drones immediately multiplies revenue with near-zero marginal infrastructure cost.",
+  exitPotential: "Decacorn ($10B+) potential. Exit pathways include IPO, or strategic acquisition by major logistics giants (Amazon, FedEx) or defense contractors.",
+  dealTermsSuggestion: "Series A: $15M at $75M pre-money valuation. Give them the capital they need to secure the first 3 national contracts.",
+  summary: "This is a category-defining startup. It combines exceptional financial upside with profound social impact. The team is stellar. This is a must-win deal for any top-tier VC.",
 };
 
 export const mockDebate: DebateMessage[] = [
@@ -176,8 +175,8 @@ export const mockYearSimulation: YearSimulation = {
 };
 
 export const mockPersonas: PersonaVerdict[] = [
-  { persona: "silicon_valley_vc", personaName: "Silicon Valley VC", verdict: "MAYBE", reasoning: "Interesting space, but I need to see 3x MoM growth before committing. The TAM is there, the team has potential, but I've seen 50 companies attack this space and most failed at enterprise sales.", offerTerms: "$5M at $30M pre-money, 20% equity with full ratchet anti-dilution", keyQuestion: "What's your unfair advantage that will let you win against the next 10 startups in this space?" },
-  { persona: "indian_vc", personaName: "Indian VC", verdict: "INVEST", reasoning: "Strong unit economics and a clear path to profitability. The India market alone could sustain this business. Capital efficient approach and the team understands frugal innovation.", offerTerms: "$2M at $15M pre-money, 15% equity with standard terms", keyQuestion: "Can you achieve positive unit economics in the Indian market within 12 months?" },
-  { persona: "angel_investor", personaName: "Angel Investor", verdict: "INVEST", reasoning: "I love backing passionate founders tackling real problems. The pain point is validated and the early traction is encouraging. At this stage, I'm betting on the team more than the metrics.", offerTerms: "$250K convertible note with $8M cap, 20% discount", keyQuestion: "Tell me about a time you failed and what you learned from it?" },
-  { persona: "shark_tank", personaName: "Shark Tank Investor", verdict: "MAYBE", reasoning: "I like the business model but the customer acquisition costs concern me. You're spending $2,800 to acquire a customer — I need to see that come down significantly. What's your revenue right now?", offerTerms: "$500K for 8% equity, with advisory services included", keyQuestion: "What are your actual sales numbers for the last 90 days?" },
+  { persona: "silicon_valley_vc", personaName: "Silicon Valley VC", verdict: "INVEST", reasoning: "This is a moonshot that's actually landing. The deep tech VTOL moat combined with B2G SaaS revenue is exactly the kind of category-defining play we look for. The hardware is hard, but your team has the pedigree.", offerTerms: "$10M at $60M pre-money, for 14.2% equity. Improvement Tip: Hire a dedicated regulatory lobbyist immediately to fast-track FAA/EASA approvals.", keyQuestion: "How do you defend against Amazon scaling their Prime Air fleet into healthcare?" },
+  { persona: "indian_vc", personaName: "Indian VC", verdict: "INVEST", reasoning: "The unit economics for developing infrastructure are brilliant. India alone has thousands of rural clinics that are disconnected by bad roads. The social impact is undeniable and the math works perfectly.", offerTerms: "$4M at $40M pre-money, for 9% equity. Improvement Tip: Partner with local state governments first rather than fighting for national level approvals.", keyQuestion: "How does the VTOL hardware perform in extreme monsoon conditions?" },
+  { persona: "angel_investor", personaName: "Angel Investor", verdict: "INVEST", reasoning: "This is why I invest in startups. You are literally saving lives. The mission is inspiring, and the fact that it makes great business sense is the cherry on top. I'm completely in.", offerTerms: "$500K convertible note with a $50M cap. Improvement Tip: Keep telling the stories of the patients you save, that's your strongest marketing asset.", keyQuestion: "What is the biggest bottleneck preventing you from launching your first 10 hubs today?" },
+  { persona: "shark_tank", personaName: "Shark Tank Investor", verdict: "INVEST", reasoning: "I usually hate hardware, but your margins on the delivery subscription are software-level. You've solved the infrastructure problem that Zipline struggles with. This is a brilliant, scalable business that does good in the world.", offerTerms: "$2M for 5% equity, plus my connections in global logistics. Improvement Tip: License the VTOL technology to commercial delivery companies for a massive secondary revenue stream.", keyQuestion: "What happens if a drone crashes in a populated area?" },
 ];

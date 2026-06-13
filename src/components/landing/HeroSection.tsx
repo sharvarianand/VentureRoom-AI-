@@ -4,11 +4,11 @@ import Link from "next/link";
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-[100vh] flex flex-col items-center justify-center overflow-hidden bg-[#050505] pt-20">
+    <section className="relative min-h-[100vh] flex flex-col items-center justify-center overflow-hidden bg-background pt-20">
       {/* Cinematic Background effects */}
       <div className="absolute inset-0 bg-[url('/grid.svg')] bg-center opacity-20" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(0,229,168,0.15)_0%,transparent_60%)]" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,rgba(79,70,229,0.1)_0%,transparent_60%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(234,179,8,0.15)_0%,transparent_60%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,rgba(34,211,238,0.05)_0%,transparent_60%)]" />
 
       {/* Animated orbs */}
       <motion.div
@@ -23,21 +23,7 @@ export default function HeroSection() {
       />
 
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
-        {/* Premium Badge */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-          className="inline-flex items-center gap-3 px-5 py-2.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-md mb-10 shadow-2xl"
-        >
-          <div className="flex -space-x-2">
-            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=100&h=100&auto=format&fit=crop" className="w-6 h-6 rounded-full border border-black" alt="Investor" />
-            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=100&h=100&auto=format&fit=crop" className="w-6 h-6 rounded-full border border-black" alt="Investor" />
-            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=100&h=100&auto=format&fit=crop" className="w-6 h-6 rounded-full border border-black" alt="Investor" />
-          </div>
-          <span className="w-1.5 h-1.5 rounded-full bg-accent animate-pulse shadow-[0_0_10px_rgba(0,229,168,1)]" />
-          <span className="text-sm text-gray-300 font-medium tracking-wide">The World's First AI Investment Committee</span>
-        </motion.div>
+
 
         {/* Title */}
         <motion.h1
@@ -48,7 +34,7 @@ export default function HeroSection() {
         >
           <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-gray-400">Pitch The</span>
           <br />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent via-emerald-400 to-secondary glow-accent drop-shadow-2xl">Virtual Shark Tank</span>
+          <span className="text-accent drop-shadow-2xl">Virtual Shark Tank</span>
         </motion.h1>
 
         {/* Subtitle */}

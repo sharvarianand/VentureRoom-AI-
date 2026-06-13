@@ -38,7 +38,7 @@ export default function CommandCenter({ statuses, currentPhase }: Props) {
         {/* Progress bar */}
         <div className="mt-4 max-w-md mx-auto h-2 bg-surface rounded-full overflow-hidden">
           <motion.div
-            className="h-full bg-gradient-to-r from-accent to-secondary rounded-full"
+            className="h-full bg-accent rounded-full"
             initial={{ width: 0 }}
             animate={{ width: `${(completedCount / totalAgents) * 100}%` }}
             transition={{ duration: 0.5 }}

@@ -106,7 +106,7 @@ export default function VoiceInterrogationMode({ sharks, startup, onNext, isDemo
 
     const utterance = new SpeechSynthesisUtterance(text);
     // Natural rate and default pitch — no distortion
-    utterance.rate = 0.92;
+    utterance.rate = 1.0;
     utterance.pitch = 1.0;
     utterance.volume = 1.0;
 

@@ -2,21 +2,21 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0A0A0A;
-  --foreground: #E5E7EB;
-  --surface: #111827;
-  --surface-light: #1F2937;
-  --accent: #00E5A8;
-  --accent-dim: #00E5A833;
-  --secondary: #4F46E5;
-  --secondary-dim: #4F46E533;
+  --background: #0B0F19;
+  --foreground: #F8FAFC;
+  --surface: #131926;
+  --surface-light: #1E293B;
+  --accent: #EAB308;
+  --accent-dim: rgba(234, 179, 8, 0.2);
+  --secondary: #22D3EE;
+  --secondary-dim: rgba(34, 211, 238, 0.2);
   --warning: #F59E0B;
-  --danger: #EF4444;
-  --muted: #6B7280;
-  --border: #1F2937;
+  --danger: #F87171;
+  --muted: #94A3B8;
+  --border: #334155;
 }
 
-theme inline {
+@theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-surface: var(--surface);
@@ -65,40 +65,34 @@ body {
 
 /* Glass card */
 .glass-card {
-  background: linear-gradient(135deg, rgba(17, 24, 39, 0.8), rgba(17, 24, 39, 0.4));
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(19, 25, 38, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(51, 65, 85, 0.5);
   border-radius: 16px;
 }
 
 .glass-card-hover:hover {
-  border-color: rgba(0, 229, 168, 0.3);
-  box-shadow: 0 0 30px rgba(0, 229, 168, 0.05);
+  border-color: rgba(234, 179, 8, 0.5);
+  box-shadow: 0 0 30px rgba(234, 179, 8, 0.1);
 }
 
 /* Glow effects */
 .glow-accent {
-  box-shadow: 0 0 20px rgba(0, 229, 168, 0.15), 0 0 60px rgba(0, 229, 168, 0.05);
+  box-shadow: 0 0 20px rgba(234, 179, 8, 0.2), 0 0 60px rgba(234, 179, 8, 0.1);
 }
 
 .glow-secondary {
-  box-shadow: 0 0 20px rgba(79, 70, 229, 0.15), 0 0 60px rgba(79, 70, 229, 0.05);
+  box-shadow: 0 0 20px rgba(34, 211, 238, 0.2), 0 0 60px rgba(34, 211, 238, 0.1);
 }
 
-/* Gradient text */
+/* Gradient text (Replaced with solid colors as requested) */
 .gradient-text {
-  background: linear-gradient(135deg, #00E5A8, #4F46E5);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: #EAB308;
 }
 
 .gradient-text-warm {
-  background: linear-gradient(135deg, #F59E0B, #EF4444);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: #F87171;
 }
 
 /* Pulse animation for agent thinking */
@@ -157,8 +151,8 @@ body {
 
 /* Radial gradient overlay */
 .radial-overlay {
-  background: radial-gradient(ellipse at top, rgba(0, 229, 168, 0.08) 0%, transparent 50%),
-    radial-gradient(ellipse at bottom right, rgba(79, 70, 229, 0.08) 0%, transparent 50%);
+  background: radial-gradient(ellipse at top, rgba(234, 179, 8, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at bottom right, rgba(34, 211, 238, 0.08) 0%, transparent 50%);
 }
 
 /* Score ring */

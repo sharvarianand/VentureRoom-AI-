@@ -47,7 +47,7 @@ export default function AnalyzePage() {
                     });
                     // We'll pass an isDemo flag later if needed
                   }}
-                  className="mb-10 w-full max-w-2xl mx-auto py-5 bg-gradient-to-r from-accent to-secondary rounded-xl font-bold text-black text-xl hover:scale-105 transition-all shadow-[0_0_40px_rgba(0,229,168,0.3)] flex items-center justify-center gap-3"
+                  className="mb-10 w-full max-w-2xl mx-auto py-5 bg-accent rounded-xl font-bold text-black text-xl hover:scale-105 transition-all shadow-[0_0_40px_rgba(234,179,8,0.3)] flex items-center justify-center gap-3"
                 >
                   <span className="relative flex h-4 w-4">
                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-black opacity-40"></span>

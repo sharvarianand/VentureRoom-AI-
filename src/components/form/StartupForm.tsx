@@ -84,14 +84,14 @@ export default function StartupForm({ onSubmit, isLoading }: Props) {
 
           {/* Description */}
           <div>
-            <label className={labelClass}>Description *</label>
-            <textarea className={`${inputClass} min-h-[100px] resize-none`} placeholder="Describe your startup, what problem it solves, and how..." value={form.description} onChange={e => update("description", e.target.value)} required />
+            <label className={labelClass}>What is your company going to make? (YC Question) *</label>
+            <textarea className={`${inputClass} min-h-[100px] resize-none`} placeholder="Describe what you're building, the problem it solves, and how it works..." value={form.description} onChange={e => update("description", e.target.value)} required />
           </div>
 
           {/* Target Audience */}
           <div>
-            <label className={labelClass}>Target Audience *</label>
-            <input type="text" className={inputClass} placeholder="e.g., Mid-market SaaS companies with 50-500 employees" value={form.targetAudience} onChange={e => update("targetAudience", e.target.value)} required />
+            <label className={labelClass}>Who needs what you're making? (YC Question) *</label>
+            <input type="text" className={inputClass} placeholder="Who exactly is your customer and how do you know they desperately need this?" value={form.targetAudience} onChange={e => update("targetAudience", e.target.value)} required />
           </div>
 
           {/* Grid: Industry + Business Model */}
@@ -154,7 +154,7 @@ export default function StartupForm({ onSubmit, isLoading }: Props) {
             className={`w-full py-4 rounded-xl font-semibold text-lg transition-all flex items-center justify-center gap-2 ${
               isLoading
                 ? "bg-accent/30 text-accent/60 cursor-not-allowed"
-                : "bg-accent text-black hover:shadow-[0_0_40px_rgba(0,229,168,0.3)]"
+                : "bg-accent text-black hover:shadow-[0_0_40px_rgba(234,179,8,0.3)]"
             }`}
           >
             {isLoading ? (
