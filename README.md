@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 VentureRoom AI — Cinematic Virtual Shark Tank Simulation
 
-## Getting Started
+VentureRoom AI is an immersive, voice-driven "Shark Tank" style simulation designed to prepare founders for real-world venture capital pitching. Through multi-agent negotiation, visual intelligence, and hands-free voice interactions, founders can pitch their startups, survive rigorous interrogation, witness investor debates, and secure virtual funding.
 
-First, run the development server:
+---
 
+## ⚡ Problem Statement (PS)
+Pitching a startup to venture capitalists is highly stressful and unforgiving. Founders face several major hurdles:
+*   **Static Preparation**: Traditional tools like pitch decks and generic chatbots do not simulate the dynamic, high-pressure environment of a live meeting.
+*   **Unprepared for Objections**: Founders often struggle when investors interrupt, probe weaknesses, or challenge their unit economics.
+*   **Lack of Negotiation Experience**: Understanding how to defend valuation, structure equity, and navigate counter-offers is difficult to practice without real-world consequences.
+
+## 💡 The Solution (Sol)
+VentureRoom AI bridges this gap by creating an immersive, multi-agent "Investor Arena" that simulates a real pitch meeting.
+1.  **AI Committee Analysis**: Before entering the tank, a committee of specialized AI agents analyzes the startup, highlighting strengths, weaknesses, competitor threats, and market gaps.
+2.  **Startup Evolution (V1.0 ➔ V2.0)**: The AI automatically refines the startup idea, proposing suggested revenue models, defensible moats, and a go-to-market strategy.
+3.  **Live Voice Interrogation**: Founders face 5 distinct AI investors (Sharks) in a voice-driven round. The founder talks; the Sharks listen, respond, and challenge in real-time.
+4.  **Investor War Room (Debate & Reveal)**: The Sharks debate the startup’s viability behind closed doors before revealing their final investment decisions (Offers vs. Rejections).
+
+---
+
+## ✨ Unique Features
+*   **🎙️ Hands-Free Voice Interrogation**: Implements Web Speech API (Recognition/Synthesis) allowing founders to pitch naturally using their microphone.
+*   **👤 Gender-Conscious Premium Voice Engine**: Automatically matches the voice selection to the gender and profile of the active Shark avatar using premium cloud-based voices (Google/Microsoft synthesis engines) at an optimal, natural speaking rate.
+*   **📊 Dynamic Founder Metrics HUD**: Tracks *Founder Confidence*, *Business Understanding*, and *Investor Trust* metrics in real-time, updating dynamically based on verbal answers.
+*   **⚖️ Live Negotiation & Deals**: Sharks propose structured term sheets (Investment Asked vs. Equity Demanded) which founders can accept or decline.
+*   **🤖 Multi-Agent Debate Chamber**: Shows a real-time terminal feed of the Sharks debating unit economics, scalability, and market risks with each other.
+*   **✨ Netflix-Quality Cinematic UI**: Built with a sleek glassmorphic dark theme, premium human investor avatars, neon glows, and custom SVG animations.
+*   **🚀 One-Click Auto-Demo**: Allows users to watch a pre-recorded walkthrough featuring an impactful medical drone network startup (**AeroHeal**) to experience the full pipeline instantly.
+
+---
+
+## 🛠️ Tech Stack
+*   **Core Framework**: Next.js 15 (App Router)
+*   **Styling**: Tailwind CSS
+*   **Animations**: Framer Motion
+*   **AI Backend**: OpenRouter APIs (Orchestrated with `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` for complex reasoning and negotiation logic)
+*   **Voice Interface**: Web Speech API (`SpeechSynthesis` & `webkitSpeechRecognition`)
+*   **Data Visualization**: Custom SVG charts and dynamic gauge rings
+
+---
+
+## ⚙️ Local Development Setup
+
+### 1. Clone the Repository
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/sharvarianand/VentureRoom-AI-.git
+cd VentureRoom-AI-
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Configure Environment Variables
+Create a `.env.local` file in the root directory and add your OpenRouter credentials:
+```env
+OPENROUTER_API_KEY=your_openrouter_api_key
+OPENROUTER_MODEL="nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Install Dependencies
+```bash
+npm install
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. Run Development Server
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000) in your browser to start pitching.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## ☁️ Deployment on Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This application is fully optimized for quick deployment on **Vercel**.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1.  **Push to GitHub**: Make sure all your local commits are pushed to your remote repository.
+2.  **Create New Vercel Project**: Go to [Vercel](https://vercel.com/new) and import your repository.
+3.  **Configure Environment Variables**: Under the *Environment Variables* section during setup, add:
+    *   `OPENROUTER_API_KEY`: *[Your OpenRouter API Key]*
+    *   `OPENROUTER_MODEL`: `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`
+4.  **Deploy**: Click **Deploy**. Vercel will automatically build the Next.js app and assign a production URL.
