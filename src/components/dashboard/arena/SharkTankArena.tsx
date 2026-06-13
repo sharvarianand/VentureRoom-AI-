@@ -28,7 +28,7 @@ interface Props {
 
 export default function SharkTankArena({ startup, personas, committee, onComplete }: Props) {
   const [phase, setPhase] = useState<ArenaPhase>('EVOLUTION');
-  const isDemo = startup.name === "GateMind AI";
+  const isDemo = startup.name === "AeroHeal";
   
   // Enhance existing personas with detailed "Shark" profiles
   const sharks = generateMockSharks(personas);
@@ -83,7 +83,7 @@ export default function SharkTankArena({ startup, personas, committee, onComplet
       case 'PITCH_DECK':
         return <PitchDeck startup={startup} onNext={() => setPhase('INTERROGATION')} isDemo={isDemo} />;
       case 'INTERROGATION':
-        return <VoiceInterrogationMode sharks={sharks} startup={startup} onNext={() => setPhase('WAR_ROOM')} isDemo={startup.name === "GateMind AI"} />;
+        return <VoiceInterrogationMode sharks={sharks} startup={startup} onNext={() => setPhase('WAR_ROOM')} isDemo={startup.name === "AeroHeal"} />;
       case 'WAR_ROOM':
         return (
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="py-20 text-center">
